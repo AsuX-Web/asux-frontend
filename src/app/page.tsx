@@ -7,6 +7,7 @@ import CaseStudies from '@/components/CaseStudies'
 import Pricing from '@/components/Pricing'
 import FAQ from '@/components/FAQ'
 import Footer from '@/components/Footer'
+import Hero_1 from "@/components/Hero_1";
 
 export default function Home() {
   return (

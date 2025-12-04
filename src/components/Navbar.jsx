@@ -18,9 +18,12 @@ import {
   Twitter,
   Github,
 } from "lucide-react";
+import SubMenu from "./Submenu.jsx";
+import { a, s } from "framer-motion/client";
 
 export default function Navbar() {
-  const [isSolutionsOpen, setIsSolutionsOpen] = useState(false);
+  const [isSubMenuOpen, setIsSubMenuOpen] = useState(false);
+  const [activeMenuItem, setActiveMenuItem] = useState(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
@@ -35,7 +38,7 @@ export default function Navbar() {
               className="text-2xl font-bold text-neural-accent"
             >
               <div className="flex items-center gap-2.5 cursor-pointer group">
-                <div className="w-9 h-9 bg-gradient-to-br from-brand-[#3B82F6] to-[#0EA5E9] rounded-lg flex items-center justify-center text-white shadow-[0_0_20px_rgba(59,130,246,0.15)] group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 bg-gradient-to-br from-[#3B82F6] to-[#0EA5E9] rounded-lg flex items-center justify-center text-white shadow-[0_0_20px_rgba(59,130,246,0.15)] group-hover:scale-105 transition-transform">
                   <Zap className="w-5 h-5 fill-current" />
                 </div>
                 <span className="font-heading font-bold text-2xl text-white tracking-tight">
@@ -62,27 +65,55 @@ export default function Navbar() {
                   key={item}
                   whileHover={{ scale: 1.05 }}
                   className="relative"
-                  onMouseEnter={() =>
-                    item === "Solutions" && setIsSolutionsOpen(true)
-                  }
-                  onMouseLeave={() =>
-                    item === "Solutions" && setIsSolutionsOpen(false)
-                  }
+                  onMouseEnter={() => {
+                    if (item === "Industries") {
+                      setIsSubMenuOpen(true);
+                      // item = "Industries"+"↓";
+                    }
+                    if (item === "Solutions") {
+                      setIsSubMenuOpen(true);
+                      //  item = "Solutions"+"↓";
+                    }
+                    setActiveMenuItem(item);
+                  }}
+                  onMouseLeave={() => {
+                    if (item === "Industries" || item === "Solutions"){
+                         setIsSubMenuOpen(false);
+                    }
+                    // if (item === "Solutions") setIsSubMenuOpen(false);
+                  }}
                 >
-                  <a href={`#${item}`} className="text-sm font-medium text-[#94A3B8] hover:text-white text-neural-silver hover:text-neural-accent transition-colors duration-200">
-                    {item} {item === "Solutions" && "↓"}
+                  <a
+                    href={`#${item}`}
+                    className="text-sm font-medium text-[#94A3B8] hover:text-white text-neural-silver hover:text-neural-accent transition-colors duration-200"
+                  >
+                    {item}
+                    {isSubMenuOpen && activeMenuItem === item && (
+                      <motion.span layoutId="activeArrow" className="text-xs">
+                        ↓
+                      </motion.span>
+                    )}
                   </a>
 
+                  {/* Indusrties Dropdown */}
+                  {isSubMenuOpen && activeMenuItem === item && (
+                    <SubMenu
+                      isSubMenuOpen={isSubMenuOpen}
+                      setIsSubMenuOpen={setIsSubMenuOpen}
+                      item={item}
+                    />
+                  )}
+
                   {/* Solutions Dropdown */}
-                  <AnimatePresence>
-                    {isSolutionsOpen && item === "Solutions" && (
+                  {/* <AnimatePresence>
+                    {isSubMenuOpen && item === "Solutions" && (
                       <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: 10 }}
                         className="absolute top-8 left-0 w-96 text-gray-300 bg-gradient-to-br from-blue-900 to-[#0EA5E9] border border-neural-accent/20 rounded-lg shadow-xl p-6 grid grid-cols-2 gap-6"
-                        onMouseEnter={() => setIsSolutionsOpen(true)}
-                        onMouseLeave={() => setIsSolutionsOpen(false)}
+                        onMouseEnter={() => setIsSubMenuOpen(true)}
+                        onMouseLeave={() => setIsSubMenuOpen(false)}
                       >
                         {[
                           {
@@ -132,7 +163,7 @@ export default function Navbar() {
                         ))}
                       </motion.div>
                     )}
-                  </AnimatePresence>
+                  </AnimatePresence> */}
                 </motion.div>
               ))}
             </div>
@@ -140,7 +171,10 @@ export default function Navbar() {
 
           {/* CTA */}
           <div className="hidden md:flex items-center gap-4">
-            <a href="#" className="text-brand-muted font-medium text-sm hover:text-white transition-colors">
+            <a
+              href="#"
+              className="text-brand-muted font-medium text-sm hover:text-white transition-colors"
+            >
               Log In
             </a>
             <a
