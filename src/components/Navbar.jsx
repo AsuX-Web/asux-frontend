@@ -77,8 +77,8 @@ export default function Navbar() {
                     setActiveMenuItem(item);
                   }}
                   onMouseLeave={() => {
-                    if (item === "Industries" || item === "Solutions"){
-                         setIsSubMenuOpen(false);
+                    if (item === "Industries" || item === "Solutions") {
+                      setIsSubMenuOpen(false);
                     }
                     // if (item === "Solutions") setIsSubMenuOpen(false);
                   }}
@@ -187,10 +187,44 @@ export default function Navbar() {
 
           {/* Mobile menu button */}
           <div className="md:hidden">
-            <button className="text-neural-silver">☰</button>
+          <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="text-gray-400 hover:text-white"
+            >
+              <Menu className="w-6 h-6" />
+            </button>
           </div>
         </div>
       </div>
+
+       {/* Mobile Menu */}
+          <div
+              className={`${
+                mobileMenuOpen ? "block" : "hidden"
+              } md:hidden bg-[#1E293B] border-b border-[#334155] absolute w-full`}
+            >
+              <div className="px-4 pt-2 pb-6 space-y-2">
+                <a
+                  href="#solutions"
+                  className="block px-3 py-3 text-base font-medium text-gray-300 hover:bg-white/5 rounded-md"
+                >
+                  Solutions
+                </a>
+                <a
+                  href="#platform"
+                  className="block px-3 py-3 text-base font-medium text-gray-300 hover:bg-white/5 rounded-md"
+                >
+                  Platform
+                </a>
+                <a
+                  href="#contact"
+                  className="block w-full mt-4 text-center bg-[#3B82F6] text-white px-3 py-3 font-bold rounded-md"
+                >
+                  Get Started
+                </a>
+              </div>
+            </div>
+
     </nav>
   );
 }
