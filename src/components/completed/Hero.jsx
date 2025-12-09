@@ -1,6 +1,7 @@
 "use client";
 import { Zap, ArrowRight, Shield, Server, Bot, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
+import LogoSlider from "../logo_slider/LogoSlider";
 
 export default function Hero() {
   // Animation Variants
@@ -23,7 +24,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="pt-32 pb-20 lg:pt-44 lg:pb-32 relative overflow-hidden h-screen">
+    <section className="pt-32 pb-20 lg:pt-44 lg:pb-32 relative overflow-hidden h-min-screen md:h-screen">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-grid pointer-events-none"></div>
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#3B82F6] opacity-[0.08] rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3"></div>
@@ -168,8 +169,10 @@ export default function Hero() {
               </div>
             </div>
           </motion.div>
+         
         </div>
       </div>
+       <LogoSlider />
     </section>
   );
 }

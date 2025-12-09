@@ -1,11 +1,17 @@
 'use client';
 
-import Navigation from './Navbar';
-import Hero from './Hero';
-import Services from './Services';
+import Navigation from './completed/Navbar';
+import Hero from './completed/Hero';
+import AIExpertise from './completed/AIExpertise';
+import Services from './completed/Services';
 import TrustStats from './TrustStats';
 import CTA from './CTA';
 import Footer from './Footer';
+// import Card from "./card/Card";
+import ServiceCard from "./card/CardSlider";
+import WorkingProcess from './completed/WorkingProcess';
+import CaseStudies from './CaseStudies';
+
 
 export default function AsuXTech() {
   return (
@@ -87,8 +93,16 @@ export default function AsuXTech() {
       `}</style>
 
       <Navigation />
+      <div>
       <Hero />
+      </div>
+      <div>
+      <AIExpertise />
+      </div>
+      <ServiceCard />
       <Services />
+      <WorkingProcess />
+      <CaseStudies />
       <TrustStats />
       <CTA />
       <Footer />

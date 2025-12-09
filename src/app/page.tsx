@@ -17,13 +17,14 @@ export default function Home() {
       {/* <Navbar />
       {/* <Test /> */}
       {/* <Hero /> */}
-      {/* <Hero />
-      <AIExpertise />
-      <WorkingProcess />
-      <CaseStudies />
-      <Pricing />
-      <FAQ />
-      <Footer /> */} 
+      {/* <Hero /> */}
+      {/* <AIExpertise /> */}
+      {/* <WorkingProcess /> */}
+      {/* <CaseStudies /> */}
+      {/* <Pricing /> */}
+      {/* <FAQ /> */}
+      {/* <Footer />  */}
+     
       <AsuXAI />
     </main>
   );

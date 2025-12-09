@@ -1,6 +1,7 @@
 // app/components/WorkingProcess.js
 'use client'
-import { motion } from 'framer-motion'
+import { motion } from 'framer-motion';
+import MachineLearningPipeline from './MachinelearningPipeline';
 
 export default function WorkingProcess() {
   const steps = [
@@ -38,7 +39,7 @@ export default function WorkingProcess() {
   ]
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-neural-chrome">
+    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#0F1623]">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -46,8 +47,8 @@ export default function WorkingProcess() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-            A Simple, Powerful <span className="text-neural-accent">Workflow</span>
+          <h2 className="text-white text-4xl lg:text-5xl font-bold mb-6">
+            A Simple, Powerful <span className="text-white">Workflow</span>
           </h2>
           <p className="text-xl text-neural-silver max-w-3xl mx-auto">
             Get from idea to production ready all in just a few simple steps.
@@ -62,12 +63,12 @@ export default function WorkingProcess() {
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="text-center group"
+              className="text-center group service-card p-4 rounded-2xl"
             >
               <div className="relative mb-6">
                 <motion.div
                   whileHover={{ scale: 1.1 }}
-                  className="w-20 h-20 mx-auto bg-neural-metallic rounded-2xl flex items-center justify-center border-2 border-neural-accent/30 group-hover:border-neural-accent transition-all duration-300"
+                  className="w-20 h-20 mx-auto bg rounded-2xl flex items-center justify-center border-2 border-neural-accent/30 group-hover:border-neural-accent transition-all duration-300"
                 >
                   <span className="text-2xl">{step.icon}</span>
                 </motion.div>
@@ -91,12 +92,12 @@ export default function WorkingProcess() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="bg-neural-metallic/50 rounded-2xl p-8 border border-neural-accent/20"
+          className="bg-neural-metallic/50 rounded-2xl"
         >
-          <h3 className="text-2xl font-bold text-neural-accent text-center mb-8">
+          <h3 className="text-2xl font-bold text-neural-accent text-center mb-5">
             Machine Learning Pipeline
           </h3>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {mlSteps.map((step, index) => (
               <motion.div
                 key={step}
@@ -108,7 +109,9 @@ export default function WorkingProcess() {
                 <div className="text-neural-accent font-semibold">{step}</div>
               </motion.div>
             ))}
-          </div>
+            
+          </div> */}
+          <MachineLearningPipeline />
         </motion.div>
       </div>
     </section>
