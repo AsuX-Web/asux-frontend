@@ -2,9 +2,9 @@
 import Navbar from '@/components/Navbar';
 import AIExpertise from '@/components/AIExpertise'
 import WorkingProcess from '@/components/WorkingProcess'
-import CaseStudies from '@/components/CaseStudies'
-import Pricing from '@/components/Pricing'
-import FAQ from '@/components/FAQ'
+import CaseStudies from '@/components/completed/CaseStudies';
+// import Pricing from '@/components/Pricing';
+// import FAQ from '@/components/FAQ'
 import Footer from '@/components/Footer'
 import Hero from "@/components/Hero";
 import Test from "@/components/test";
@@ -20,12 +20,11 @@ export default function Home() {
       {/* <Hero /> */}
       {/* <AIExpertise /> */}
       {/* <WorkingProcess /> */}
+      <AsuXAI />
       {/* <CaseStudies /> */}
-      {/* <Pricing /> */}
       {/* <FAQ /> */}
       {/* <Footer />  */}
      
-      <AsuXAI />
     </main>
   );
 

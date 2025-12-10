@@ -145,7 +145,7 @@ const MachineLearningPipeline = () => {
   ];
 
   return (
-    <div className="p-8 flex flex-col items-center justify-center border rounded-2xl">
+    <div className="p-8 flex flex-col items-center justify-center rounded-2xl">
       {/* <h1 className="text-3xl font-bold text-gray-800 mb-12">Machine Learning Pipeline</h1> */}
 
       <div className="w-full max-w-4xl">
@@ -170,12 +170,12 @@ const MachineLearningPipeline = () => {
 
                     {/* Connecting line (except for first) */}
                     {index > 0 && (
-                      <div className="absolute top-1/2 -left-1/2 w-full h-1 bg-blue-500 -translate-y-1/2"></div>
+                      <div className="absolute top-1/2 -left-1/2 w-full h-1 bg-blue-800 -translate-y-1/2"></div>
                     )}
                   </div>
 
                   {/* Step title */}
-                  <div className="bg mt-6 px-4 py-3 rounded-lg shadow-sm min-w-[140px] text-center">
+                  <div className="bg border mt-6 px-4 py-3 rounded-lg shadow-sm min-w-[140px] text-center">
                     <h3 className="font-semibold text-gray-200">
                       {step.title}
                     </h3>
@@ -199,7 +199,7 @@ const MachineLearningPipeline = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            <div className="bg-blue-50 p-6 rounded-xl border border-blue-100">
+            <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 shadow-[4px_4px_0px_0px_#aaa] hover:-translate-y-2 transition duration-300">
               <h4 className="font-bold text-blue-700 mb-2">Input Phase</h4>
               <p className="text-gray-700 text-sm">
                 Data collection, cleaning, and preprocessing to prepare for
@@ -212,7 +212,7 @@ const MachineLearningPipeline = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            <div className="bg-green-50 p-6 rounded-xl border border-green-100">
+            <div className="bg-green-50 p-6 rounded-xl border border-green-100 shadow-[4px_4px_0px_0px_#aaa] hover:-translate-y-2 transition duration-300">
               <h4 className="font-bold text-green-700 mb-2">Output Phase</h4>
               <p className="text-gray-700 text-sm">
                 Testing, validation, and deployment of trained models to

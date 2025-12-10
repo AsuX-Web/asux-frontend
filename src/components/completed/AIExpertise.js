@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { motion } from "framer-motion";
 import {
   Eye,
   MessageSquare,
@@ -8,6 +9,7 @@ import {
   ChevronRight,
   View,
 } from "lucide-react";
+import { desc } from "framer-motion/client";
 
 export default function AIExpertiseSimple() {
   const [activeTab, setActiveTab] = useState("cv");
@@ -18,35 +20,40 @@ export default function AIExpertiseSimple() {
       name: "Computer Vision",
       icon: <Eye className="w-5 h-5" />,
       color: "#3B82F6",
+      description: "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights."
     },
     {
       id: "nlp",
       name: "NLP",
       icon: <MessageSquare className="w-5 h-5" />,
       color: "#10B981",
+      description: "NLP, or Natural Language Processing, enables machines to understand, interpret, and generate human language. As a leading AI development company, we create NLP models that power chatbots, sentiment analysis tools, and language translation services, enhancing communication and data extraction from text."
     },
     {
       id: "ds",
       name: "Data Science",
       icon: <Database className="w-5 h-5" />,
       color: "#8B5CF6",
+      description: "Data Science involves extracting insights and knowledge from structured and unstructured data. As a top AI technology company, we leverage advanced statistical methods, machine learning, and data visualization techniques to help businesses make data-driven decisions and uncover hidden patterns."
     },
     {
       id: "genai",
       name: "Gen AI",
       icon: <Cpu className="w-5 h-5" />,
       color: "#F59E0B",
+      description: "Generative AI focuses on creating new content, such as images, text, and music, using machine learning models. As a trusted AI development company, we build generative models that enable businesses to automate content creation, enhance creativity, and develop innovative solutions across various industries."
     },
     {
       id: "studio",
       name: "AI Studio",
       icon: <View className="w-5 h-5" />,
       color: "#F0059E",
+      description: "AI Studio is an integrated development environment designed for building, training, and deploying AI models. As a leading AI technology company, we provide tools and platforms that streamline the AI development process, enabling data scientists and developers to collaborate effectively and accelerate innovation."
     },
   ];
 
-  const activeDescription =
-    "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights.";
+  // const activeDescription =
+  //   "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights."
 
   return (
     <section className="pt-6 pb-10 bg-[#0F1623] border-y border-white/5 md:pt-15 md:pb-8 relative overflow-hidden h-min-screen md:h-screen">
@@ -55,56 +62,16 @@ export default function AIExpertiseSimple() {
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#2DD4BF] opacity-[0.05] rounded-full blur-[100px] translate-y-1/3 -translate-x-1/3"></div>
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#3B82F6] opacity-[0.08] rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3"></div> */}
 
-      {/* <!-- Effect 1: Orbital Circles --> */}
-      {/* <div className="absolute inset-0 overflow-hidden pointer-events-none">
-  <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#3B82F6] opacity-[0.03] rounded-full blur-[80px] -translate-x-1/2 -translate-y-1/2"></div>
-  <div className="absolute bottom-1/3 right-1/3 w-[350px] h-[350px] bg-[#2DD4BF] opacity-[0.04] rounded-full blur-[90px] translate-x-1/3 translate-y-1/4"></div>
-  <div className="absolute top-1/2 left-1/2 w-[500px] h-[500px] border border-[#3B82F6] opacity-[0.08] rounded-full -translate-x-1/2 -translate-y-1/2"></div>
-</div> */}
-      {/* 
-<!-- Effect 2: Corner Glows -->
-<div className="absolute inset-0 overflow-hidden pointer-events-none">
-  <div className="absolute top-0 left-0 w-[450px] h-[450px] bg-[#3B82F6] opacity-[0.06] rounded-full blur-[120px] -translate-x-1/4 -translate-y-1/4"></div>
-  <div className="absolute bottom-0 right-0 w-[450px] h-[450px] bg-[#2DD4BF] opacity-[0.06] rounded-full blur-[120px] translate-x-1/4 translate-y-1/4"></div>
-  <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-[#3B82F6] opacity-[0.04] rounded-full blur-[100px] translate-x-1/3 -translate-y-1/3"></div>
-  <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-[#2DD4BF] opacity-[0.04] rounded-full blur-[100px] -translate-x-1/3 translate-y-1/3"></div>
-</div> */}
-      {/* <!-- Effect 3: Floating Rings -->
-<div className="absolute inset-0 overflow-hidden pointer-events-none">
-  <div className="absolute top-1/3 left-1/4 w-[600px] h-[600px] border-[3px] border-[#3B82F6] opacity-[0.1] rounded-full blur-[1px] -translate-x-1/3 -translate-y-1/3 animate-spin-slow"></div>
-  <div className="absolute bottom-1/3 right-1/4 w-[450px] h-[450px] border-[2px] border-[#2DD4BF] opacity-[0.15] rounded-full blur-[1px] translate-x-1/4 translate-y-1/4 animate-spin-slow-reverse"></div>
-  <div className="absolute top-1/2 left-1/2 w-[350px] h-[350px] border border-[#3B82F6] opacity-[0.08] rounded-full -translate-x-1/2 -translate-y-1/2 animate-spin-slow"></div>
-</div> */}
-
-      {/* <!-- Effect 5: Pulsing Spheres -->
-      <div className="absolute inset-0 overflow-hidden pointer-events-none h-min-screen">
-        <div className="absolute top-1/2 left-1/3 w-[400px] h-[400px] bg-[#3B82F6] opacity-[0.05] rounded-full blur-[100px] -translate-x-1/3 -translate-y-1/2 animate-pulse"></div>
-        <div className="absolute top-1/3 right-1/4 w-[350px] h-[350px] bg-[#2DD4BF] opacity-[0.06] rounded-full blur-[90px] translate-x-1/4 -translate-y-1/3 animate-pulse delay-1000"></div>
-        <div className="absolute bottom-1/4 left-1/2 w-[450px] h-[450px] bg-[#3B82F6] opacity-[0.04] rounded-full blur-[110px] -translate-x-1/2 translate-y-1/4 animate-pulse delay-500"></div>
-      </div> */}
-
-      {/* <!-- Effect 10: Wave Layers -->
-<div className="absolute inset-0 overflow-hidden pointer-events-none">
-  <div className="absolute top-0 left-0 w-full h-1/3 bg-gradient-to-b from-[#3B82F6]/[0.03] to-transparent blur-[1px]"></div>
-  <div className="absolute top-1/3 left-0 w-full h-1/3 bg-gradient-to-b from-[#2DD4BF]/[0.02] to-transparent blur-[1px]"></div>
-  <div className="absolute top-2/3 left-0 w-full h-1/3 bg-gradient-to-b from-[#3B82F6]/[0.01] to-transparent blur-[1px]"></div>
-  <div className="absolute bottom-0 left-1/4 w-[500px] h-[500px] bg-[#2DD4BF] opacity-[0.04] rounded-full blur-[100px] -translate-x-1/4 translate-y-1/2"></div>
-  <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#3B82F6] opacity-[0.04] rounded-full blur-[100px] translate-x-1/4 -translate-y-1/2"></div>
-</div> */}
-
-
-{/* <!-- Effect 6: Diagonal Flow --> */}
-{/* <div className="absolute inset-0 overflow-hidden pointer-events-none">
-  <div className="absolute top-0 left-0 w-[800px] h-[800px] bg-gradient-to-br from-[#3B82F6]/[0.05] via-transparent to-[#2DD4BF]/[0.03] blur-[80px] -translate-x-1/3 -translate-y-1/3"></div>
-  <div className="absolute bottom-0 right-0 w-[800px] h-[800px] bg-gradient-to-tl from-[#2DD4BF]/[0.05] via-transparent to-[#3B82F6]/[0.03] blur-[80px] translate-x-1/3 translate-y-1/3"></div>
-  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/[0.02] to-transparent"></div>
-</div> */}
-
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="flex flex-col">
           {/* grid lg:grid-rows-2 gap-4 md:gap-5 border-2 */}
           {/* Left Column */}
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
           <div className="mb-3 md:mb-10">
             <h1 className="text-2xl md:text-5xl font-bold text-gray-200 leading-tight mb-2 md:mb-8">
               AI Expertise
@@ -160,10 +127,16 @@ export default function AIExpertiseSimple() {
               ))}
             </div>
           </div>
+          </motion.div>
 
           
 
           {/* Right Column */}
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
           <div className="ai-experties-card rounded-2xl p-2 lg:p-5">
             <div className="grid grid-rows-2 md:flex md:flex-row">
               <div className="md:p-10 md:w-2/5">
@@ -198,10 +171,13 @@ export default function AIExpertiseSimple() {
                     }}
                   />
                 </div>
-
-                <p className="text-gray-400 text-xs md:text-lg leading-relaxed">
-                  {activeDescription}
+              {expertiseAreas.map((area,index) => (
+                <p 
+                key={index}
+                className="text-gray-400 text-xs md:text-lg leading-relaxed">
+                  {area.id === activeTab && area.description}
                 </p>
+              ))}
               </div>
               {/* right side content */}
               <div className="bg-gray-400 rounded-2xl  md:w-3/5">
@@ -227,6 +203,7 @@ export default function AIExpertiseSimple() {
               </div>
             </div>
           </div>
+          </motion.div>
         </div>
       </div>
       <div className="absolute inset-0 bg-grid pointer-events-none opacity-10"></div>

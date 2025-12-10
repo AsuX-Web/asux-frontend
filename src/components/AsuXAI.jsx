@@ -7,10 +7,12 @@ import Services from './completed/Services';
 import TrustStats from './TrustStats';
 import CTA from './CTA';
 import Footer from './Footer';
-// import Card from "./card/Card";
 import ServiceCard from "./card/CardSlider";
 import WorkingProcess from './completed/WorkingProcess';
-import CaseStudies from './CaseStudies';
+import CaseStudies from './completed/CaseStudies';
+import Testimonial from './completed/Testimonial';
+import Pricing from './completed/Pricing';
+import FAQ from './completed/FAQ';
 
 
 export default function AsuXTech() {
@@ -103,6 +105,9 @@ export default function AsuXTech() {
       <Services />
       <WorkingProcess />
       <CaseStudies />
+      <Testimonial /> 
+      <Pricing />
+      <FAQ />
       <TrustStats />
       <CTA />
       <Footer />

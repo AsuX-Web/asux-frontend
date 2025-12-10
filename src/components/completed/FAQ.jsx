@@ -26,17 +26,18 @@ export default function FAQ() {
   ]
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-neural-metallic">
-      <div className="max-w-7xl mx-auto">
+    <section className="py-20 px-4 bg-[#0f1623] sm:px-6 lg:px-8 bg-neural-metallic">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* FAQ Section */}
           <div>
             <motion.h2
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
-              className="text-4xl lg:text-5xl font-bold mb-8"
+              className="text-3xl lg:text-4xl font-bold mb-8"
             >
-              Frequently Asked <span className="text-neural-accent">Questions</span>
+                 <span className='text-white'>Frequently Asked Questions</span> 
+                
             </motion.h2>
 
             <div className="space-y-4">
@@ -89,10 +90,13 @@ export default function FAQ() {
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="bg-neural-chrome/50 border border-neural-accent/20 rounded-2xl p-8 backdrop-blur-sm"
+            className="bg border rounded-2xl p-8 backdrop-blur-sm"
           >
-            <h3 className="text-3xl font-bold text-neural-accent mb-4">
-              Join Our Newsletter
+            <h3 className="text-3xl font-bold text-center mb-4">
+               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
+                  Join Our Newsletter
+               </span>
+              
             </h3>
             <p className="text-neural-silver mb-6">
               Stay ahead of the curve with the latest in AI innovation, product updates, 
@@ -114,9 +118,11 @@ export default function FAQ() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 type="submit"
-                className="w-full py-3 bg-neural-accent text-neural-chrome font-semibold rounded-lg hover:bg-blue-500 transition-colors duration-200"
+                className="w-full py-3 bg-neural-accent text-neural-chrome font-semibold rounded-lg hover:bg-blue-900 transition-colors duration-200"
               >
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
                 Subscribe
+              </span>
               </motion.button>
             </form>
           </motion.div>

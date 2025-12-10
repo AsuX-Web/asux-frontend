@@ -40,14 +40,14 @@ export default function WorkingProcess() {
 
   return (
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#0F1623]">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-white text-4xl lg:text-5xl font-bold mb-6">
+          <h2 className="text-white text-3xl lg:text-4xl font-bold mb-6">
             A Simple, Powerful <span className="text-white">Workflow</span>
           </h2>
           <p className="text-xl text-neural-silver max-w-3xl mx-auto">
