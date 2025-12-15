@@ -24,13 +24,13 @@ export default function Hero() {
   };
 
   return (
-    <section className="pt-32 pb-20 lg:pt-44 lg:pb-32 relative overflow-hidden h-min-screen md:h-screen">
+    <section className="pt-32 pb-10 relative overflow-hidden h-min-screen">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-grid pointer-events-none"></div>
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#3B82F6] opacity-[0.08] rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3"></div>
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#2DD4BF] opacity-[0.05] rounded-full blur-[100px] translate-y-1/3 -translate-x-1/3"></div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-16">
           {/* Hero Content */}
           <motion.div

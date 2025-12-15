@@ -4,9 +4,8 @@ import Navigation from './completed/Navbar';
 import Hero from './completed/Hero';
 import AIExpertise from './completed/AIExpertise';
 import Services from './completed/Services';
-import TrustStats from './TrustStats';
-import CTA from './CTA';
-import Footer from './Footer';
+import CTA from './completed/CTA';
+import Footer from './completed/Footer';
 import ServiceCard from "./card/CardSlider";
 import WorkingProcess from './completed/WorkingProcess';
 import CaseStudies from './completed/CaseStudies';
@@ -108,7 +107,6 @@ export default function AsuXTech() {
       <Testimonial /> 
       <Pricing />
       <FAQ />
-      <TrustStats />
       <CTA />
       <Footer />
     </div>

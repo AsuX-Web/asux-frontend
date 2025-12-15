@@ -1,6 +1,7 @@
 // app/components/WorkingProcess.js
 'use client'
 import { motion } from 'framer-motion';
+import {Upload, Zap, Bot, Link } from 'lucide-react';
 import MachineLearningPipeline from './MachinelearningPipeline';
 
 export default function WorkingProcess() {
@@ -9,25 +10,25 @@ export default function WorkingProcess() {
       number: '01',
       title: 'Input Your Data / Prompt',
       description: 'Start by providing your data, whether it\'s true, anywhere or complete, provided for our AI to process.',
-      icon: '📥'
+      icon: <Upload className="w-8 h-8" />
     },
     {
       number: '02',
       title: 'AI Processes Instantly',
       description: 'Our advanced models analyze your input, perform the required task, and generate the outputs.',
-      icon: '⚡'
+      icon: <Zap lassName="w-8 h-8" />
     },
     {
       number: '03',
       title: 'Get Output & Automate',
       description: 'Recover your high-quality music has our tools designed to fit processes for future tasks and workflows.',
-      icon: '🤖'
+      icon: <Bot className="w-8 h-8"/>
     },
     {
       number: '04',
       title: 'Integrate Your Business',
       description: 'Daily/integrate the AI-powered results into your existing applications and features processes via our API.',
-      icon: '🔗'
+      icon: <Link className="w-8 h-8" />
     }
   ]
 
@@ -68,9 +69,9 @@ export default function WorkingProcess() {
               <div className="relative mb-6">
                 <motion.div
                   whileHover={{ scale: 1.1 }}
-                  className="w-20 h-20 mx-auto bg rounded-2xl flex items-center justify-center border-2 border-neural-accent/30 group-hover:border-neural-accent transition-all duration-300"
+                  className="w-20 h-20 mx-auto bg rounded-2xl flex items-center justify-center border-1 border-blue-400 group-hover:border-blue-400 transition-all duration-300"
                 >
-                  <span className="text-2xl">{step.icon}</span>
+                  <span className="text-2xl text-blue-400">{step.icon}</span>
                 </motion.div>
                 <div className="absolute -top-2 -right-2 w-8 h-8 bg-neural-accent rounded-full flex items-center justify-center text-neural-chrome text-sm font-bold">
                   {step.number}

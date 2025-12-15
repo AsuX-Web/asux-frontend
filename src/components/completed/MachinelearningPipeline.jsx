@@ -169,9 +169,9 @@ const MachineLearningPipeline = () => {
                     </div>
 
                     {/* Connecting line (except for first) */}
-                    {index > 0 && (
+                    {/* {index > 0 && (
                       <div className="absolute top-1/2 -left-1/2 w-full h-1 bg-blue-800 -translate-y-1/2"></div>
-                    )}
+                    )} */}
                   </div>
 
                   {/* Step title */}
