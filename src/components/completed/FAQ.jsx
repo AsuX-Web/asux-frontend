@@ -47,7 +47,7 @@ export default function FAQ() {
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="border border-neural-accent/20 rounded-lg bg-neural-chrome/30"
+                  className="border bg border-neural-accent/20 rounded-lg bg-neural-chrome/30"
                 >
                   <button
                     onClick={() => setOpenIndex(openIndex === index ? null : index)}
