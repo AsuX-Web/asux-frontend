@@ -16,7 +16,7 @@ export default function WorkingProcess() {
       number: '02',
       title: 'AI Processes Instantly',
       description: 'Our advanced models analyze your input, perform the required task, and generate the outputs.',
-      icon: <Zap lassName="w-8 h-8" />
+      icon: <Zap className="w-8 h-8" />
     },
     {
       number: '03',
