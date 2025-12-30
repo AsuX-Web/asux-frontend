@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import {
   Eye,
@@ -10,9 +10,12 @@ import {
   View,
 } from "lucide-react";
 import { desc } from "framer-motion/client";
+import VideoPlayer from '@/components/video/Video'
 
 export default function AIExpertiseSimple() {
   const [activeTab, setActiveTab] = useState("cv");
+  const [activeData, setActiveData] = useState({});
+
 
   const expertiseAreas = [
     {
@@ -20,6 +23,7 @@ export default function AIExpertiseSimple() {
       name: "Computer Vision",
       icon: <Eye className="w-5 h-5" />,
       color: "#3B82F6",
+      ytbVideoLink: "https://www.youtube.com/watch?v=mrdRHsIkK_c&list=RDeRDojLoCDpQ&index=11",
       description: "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights."
     },
     {
@@ -27,6 +31,7 @@ export default function AIExpertiseSimple() {
       name: "NLP",
       icon: <MessageSquare className="w-5 h-5" />,
       color: "#10B981",
+      ytbVideoLink: "https://www.youtube.com/watch?v=BSJa1UytM8w&list=RDeRDojLoCDpQ&index=5",
       description: "NLP, or Natural Language Processing, enables machines to understand, interpret, and generate human language. As a leading AI development company, we create NLP models that power chatbots, sentiment analysis tools, and language translation services, enhancing communication and data extraction from text."
     },
     {
@@ -34,6 +39,7 @@ export default function AIExpertiseSimple() {
       name: "Data Science",
       icon: <Database className="w-5 h-5" />,
       color: "#8B5CF6",
+      ytbVideoLink: "https://www.youtube.com/watch?v=nmTp_esz_Q8&list=RDeRDojLoCDpQ&index=12",
       description: "Data Science involves extracting insights and knowledge from structured and unstructured data. As a top AI technology company, we leverage advanced statistical methods, machine learning, and data visualization techniques to help businesses make data-driven decisions and uncover hidden patterns."
     },
     {
@@ -41,6 +47,7 @@ export default function AIExpertiseSimple() {
       name: "Gen AI",
       icon: <Cpu className="w-5 h-5" />,
       color: "#F59E0B",
+      ytbVideoLink: "",
       description: "Generative AI focuses on creating new content, such as images, text, and music, using machine learning models. As a trusted AI development company, we build generative models that enable businesses to automate content creation, enhance creativity, and develop innovative solutions across various industries."
     },
     {
@@ -48,9 +55,19 @@ export default function AIExpertiseSimple() {
       name: "AI Studio",
       icon: <View className="w-5 h-5" />,
       color: "#F0059E",
+      ytbVideoLink: '',
       description: "AI Studio is an integrated development environment designed for building, training, and deploying AI models. As a leading AI technology company, we provide tools and platforms that streamline the AI development process, enabling data scientists and developers to collaborate effectively and accelerate innovation."
     },
   ];
+
+  useEffect(() => {
+  const data = expertiseAreas.find(
+    (item) => item.id === activeTab
+  );
+
+    setActiveData(data);
+
+  }, [activeTab]);
 
   // const activeDescription =
   //   "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights."
@@ -174,14 +191,16 @@ export default function AIExpertiseSimple() {
               {expertiseAreas.map((area,index) => (
                 <p 
                 key={index}
-                className="text-gray-400 text-xs md:text-lg leading-relaxed">
+                className="text-gray-400 text-xs md:text-sm lg:text-sm leading-relaxed">
                   {area.id === activeTab && area.description}
                 </p>
               ))}
               </div>
               {/* right side content */}
-              <div className="bg-gray-400 rounded-2xl  md:w-3/5">
-                hi this asux ai home page.
+              <div className="rounded-2xl  md:w-3/5">
+               
+                <VideoPlayer videoLink={activeData.ytbVideoLink} />
+               
               </div>
             </div>
 
