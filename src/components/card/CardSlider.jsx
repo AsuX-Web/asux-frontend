@@ -147,7 +147,7 @@ const ServiceCard = () => {
 
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-4">
             Our
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
+            <span className="text-transparent bg-clip-text bg-[#3B82F6] ">
               {" "}
               Services
             </span>

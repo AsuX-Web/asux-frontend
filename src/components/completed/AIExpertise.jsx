@@ -16,6 +16,7 @@ export default function AIExpertiseSimple() {
   const [activeTab, setActiveTab] = useState("cv");
   const [activeData, setActiveData] = useState({});
 
+  
 
   const expertiseAreas = [
     {
@@ -68,6 +69,8 @@ export default function AIExpertiseSimple() {
     setActiveData(data);
 
   }, [activeTab]);
+
+  
 
   // const activeDescription =
   //   "VisionX, being a leader among AI technology companies, builds computer vision models that use fixed or on-device camera images and video feeds to understand the context of the scenery, detect objects and text, and capture detailed attributes. This creates a Google Analytics look-alike of the physical world for intelligent and actionable insights."

@@ -100,7 +100,7 @@ export default function Testimonial() {
                 transition={{ duration: 0.5, delay: 0.1 }}
               >
             <div key={index} className="mt-10 text-center">
-              <span className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#43f0d9]">
+              <span className="text-3xl font-bold text-transparent bg-clip-text bg-[#3B82F6]">
                 {stat.value}
               </span>
               <p className="text-[#94A3B8]">{stat.label}</p>
