@@ -93,7 +93,7 @@ export default function FAQ() {
             className="bg border rounded-2xl p-8 backdrop-blur-sm"
           >
             <h3 className="text-3xl font-bold text-center mb-4">
-               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
+               <span className="text-transparent bg-clip-text bg-[#3B82F6] ">
                   Join Our Newsletter
                </span>
               
@@ -120,7 +120,7 @@ export default function FAQ() {
                 type="submit"
                 className="w-full py-3 bg-neural-accent text-neural-chrome font-semibold rounded-lg hover:bg-blue-900 transition-colors duration-200"
               >
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
+              <span className="text-transparent bg-clip-text bg-[#3B82F6] ">
                 Subscribe
               </span>
               </motion.button>

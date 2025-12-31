@@ -119,15 +119,15 @@ export default function Pricing() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className={`w-full py-2 font-semibold rounded-lg transition-colors duration-200 ${
+                className={`w-full py-2 font-semibold  text-[#3B82F6] rounded-lg transition-colors duration-200 ${
                   plan.buttonVariant === 'accent'
-                    ? 'border  text-white  hover:bg-[#037463]'
+                    ? 'border hover:bg-[#3B82F6]  hover:text-white'
                     : plan.buttonVariant === 'primary'
-                    ? 'border text-white  hover:bg-[#2b5f54]'
-                    : 'border text-white hover:bg-[#1b534c] hover:text-neural-chrome'
+                    ? 'border hover:bg-[#3B82F6]  hover:text-white'
+                    : 'border hover:bg-[#3B82F6]  hover:text-white'
                 }`}
               >
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] to-[#2DD4BF]">
+                <span className=" bg-clip-text">
                 {plan.buttonText}
                 </span>
               </motion.button>

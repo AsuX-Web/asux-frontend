@@ -158,11 +158,11 @@ const MachineLearningPipeline = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <div className="relative flex flex-col sm:flex-row justify-between">
-              {steps.map((step, index) => (
+              {steps.map((step) => (
                 <div key={step.number} className="flex flex-col items-center ">
                   {/* Step circle */}
                   <div className="relative">
-                    <div className="w-16 h-16 rounded-full bg-blue-500 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                    <div className="w-16 h-16 rounded-full bg-[#3B82F6] border-4 border-white shadow-lg flex items-center justify-center z-10">
                       <span className="text-white font-bold text-lg">
                         {step.number}
                       </span>
